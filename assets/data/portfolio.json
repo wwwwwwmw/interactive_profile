@@ -1,0 +1,131 @@
+{
+    "personal_info": {
+        "name": "Nguyen Van An",
+        "title": "Full-Stack Developer & Flutter Enthusiast",
+        "email": "nguyenvanan.dev@gmail.com",
+        "github": "https://github.com/nguyenvanan",
+        "linkedin": "https://linkedin.com/in/nguyenvanan",
+        "avatar_url": "https://i.pravatar.cc/300?img=11",
+        "bio": "Passionate software engineer with 5+ years of experience in building scalable web & mobile applications. Love automation, clean architecture, and beautiful UIs."
+    },
+    "skills": [
+        {
+            "name": "Flutter / Dart",
+            "percentage": 92
+        },
+        {
+            "name": "Node.js / Express",
+            "percentage": 88
+        },
+        {
+            "name": "Python / Automation",
+            "percentage": 85
+        },
+        {
+            "name": "React / TypeScript",
+            "percentage": 78
+        },
+        {
+            "name": "Docker / CI-CD",
+            "percentage": 75
+        },
+        {
+            "name": "Firebase / Cloud",
+            "percentage": 80
+        },
+        {
+            "name": "SQL / NoSQL",
+            "percentage": 82
+        },
+        {
+            "name": "Git / GitHub Actions",
+            "percentage": 90
+        }
+    ],
+    "projects": [
+        {
+            "id": "proj_1",
+            "name": "DevTask Manager",
+            "description": "A Kanban-style task management app built with Flutter. Features drag-and-drop boards, real-time sync, and AI-powered task suggestions.",
+            "technologies": [
+                "Flutter",
+                "Dart",
+                "Hive",
+                "Provider"
+            ],
+            "icon": "task_alt",
+            "color": "#4CAF50",
+            "link": "https://github.com/nguyenvanan/devtask-manager"
+        },
+        {
+            "id": "proj_2",
+            "name": "SmartHome IoT Dashboard",
+            "description": "Real-time IoT dashboard for monitoring smart home devices. Supports MQTT protocol, live charts, and automated alerts.",
+            "technologies": [
+                "Flutter",
+                "Node.js",
+                "MQTT",
+                "InfluxDB"
+            ],
+            "icon": "home",
+            "color": "#2196F3",
+            "link": "https://github.com/nguyenvanan/smarthome-dashboard"
+        },
+        {
+            "id": "proj_3",
+            "name": "Expense Tracker Pro",
+            "description": "Personal finance tracker with budget planning, spending analytics, and receipt scanning via OCR. Offline-first architecture.",
+            "technologies": [
+                "Flutter",
+                "Hive",
+                "FL Chart",
+                "Google ML Kit"
+            ],
+            "icon": "account_balance_wallet",
+            "color": "#FF9800",
+            "link": "https://github.com/nguyenvanan/expense-tracker"
+        },
+        {
+            "id": "proj_4",
+            "name": "Auto Deploy Pipeline",
+            "description": "A Node.js CLI tool that automates CI/CD pipeline setup for multiple cloud providers. Supports AWS, GCP, and Azure.",
+            "technologies": [
+                "Node.js",
+                "TypeScript",
+                "Docker",
+                "GitHub Actions"
+            ],
+            "icon": "rocket_launch",
+            "color": "#9C27B0",
+            "link": "https://github.com/nguyenvanan/auto-deploy"
+        },
+        {
+            "id": "proj_5",
+            "name": "Web Scraper Automation",
+            "description": "Python-based web scraper with scheduling, proxy rotation, and data export to multiple formats. Built for large-scale data collection.",
+            "technologies": [
+                "Python",
+                "Selenium",
+                "BeautifulSoup",
+                "Redis"
+            ],
+            "icon": "bug_report",
+            "color": "#F44336",
+            "link": "https://github.com/nguyenvanan/web-scraper-auto"
+        },
+        {
+            "id": "proj_6",
+            "name": "Chat Realtime App",
+            "description": "End-to-end encrypted messaging app with voice messages, file sharing, and group chat. Built with Flutter and Firebase.",
+            "technologies": [
+                "Flutter",
+                "Firebase",
+                "WebSocket",
+                "Encryption"
+            ],
+            "icon": "chat",
+            "color": "#00BCD4",
+            "link": "https://github.com/nguyenvanan/chat-realtime"
+        }
+    ]
+}
