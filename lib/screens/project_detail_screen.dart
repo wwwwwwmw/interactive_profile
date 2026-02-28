@@ -1,7 +1,8 @@
 import 'package:flutter/material.dart';
-import '../models/portfolio_model.dart';
-import '../utils/helpers.dart';
 import 'package:url_launcher/url_launcher.dart';
+import '../models/portfolio_model.dart';
+import '../utils/constants.dart';
+import '../utils/helpers.dart';
 
 class ProjectDetailScreen extends StatelessWidget {
   final Project project;
@@ -12,6 +13,7 @@ class ProjectDetailScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     final projectColor = colorFromHex(project.color);
     final projectIcon = getIconFromString(project.icon);
+    final cs = Theme.of(context).colorScheme;
 
     return Scaffold(
       body: CustomScrollView(
@@ -51,7 +53,8 @@ class ProjectDetailScreen extends StatelessWidget {
                       height: 80,
                       decoration: BoxDecoration(
                         color: Colors.white.withValues(alpha: 0.2),
-                        borderRadius: BorderRadius.circular(20),
+                        borderRadius:
+                            BorderRadius.circular(AppRadius.xl),
                       ),
                       child: Icon(
                         projectIcon,
@@ -66,7 +69,7 @@ class ProjectDetailScreen extends StatelessWidget {
           ),
           SliverToBoxAdapter(
             child: Padding(
-              padding: const EdgeInsets.all(24),
+              padding: const EdgeInsets.all(AppSpacing.xxl),
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
@@ -77,45 +80,46 @@ class ProjectDetailScreen extends StatelessWidget {
                       color: Colors.transparent,
                       child: Text(
                         project.name,
-                        style: const TextStyle(
+                        style: TextStyle(
                           fontSize: 26,
                           fontWeight: FontWeight.bold,
+                          color: cs.onSurface,
                         ),
                       ),
                     ),
                   ),
-                  const SizedBox(height: 16),
+                  const SizedBox(height: AppSpacing.lg),
 
                   // Description
-                  const Text(
+                  Text(
                     'About this project',
                     style: TextStyle(
                       fontSize: 18,
                       fontWeight: FontWeight.w600,
-                      color: Colors.black87,
+                      color: cs.onSurface.withValues(alpha: 0.87),
                     ),
                   ),
-                  const SizedBox(height: 10),
+                  const SizedBox(height: AppSpacing.md),
                   Text(
                     project.description,
                     style: TextStyle(
                       fontSize: 15,
-                      color: Colors.grey.shade700,
+                      color: cs.onSurface.withValues(alpha: 0.7),
                       height: 1.6,
                     ),
                   ),
-                  const SizedBox(height: 28),
+                  const SizedBox(height: AppSpacing.xxxl - AppSpacing.xs),
 
                   // Technologies
-                  const Text(
+                  Text(
                     'Technologies Used',
                     style: TextStyle(
                       fontSize: 18,
                       fontWeight: FontWeight.w600,
-                      color: Colors.black87,
+                      color: cs.onSurface.withValues(alpha: 0.87),
                     ),
                   ),
-                  const SizedBox(height: 12),
+                  const SizedBox(height: AppSpacing.md),
                   Wrap(
                     spacing: 10,
                     runSpacing: 10,
@@ -130,15 +134,17 @@ class ProjectDetailScreen extends StatelessWidget {
                             color: projectColor,
                           ),
                         ),
-                        backgroundColor: projectColor.withValues(alpha: 0.1),
+                        backgroundColor:
+                            projectColor.withValues(alpha: 0.1),
                         side: BorderSide.none,
                         shape: RoundedRectangleBorder(
-                          borderRadius: BorderRadius.circular(20),
+                          borderRadius:
+                              BorderRadius.circular(AppRadius.pill),
                         ),
                       );
                     }).toList(),
                   ),
-                  const SizedBox(height: 32),
+                  const SizedBox(height: AppSpacing.xxxl),
 
                   // Open link button
                   SizedBox(
@@ -150,9 +156,11 @@ class ProjectDetailScreen extends StatelessWidget {
                       style: ElevatedButton.styleFrom(
                         backgroundColor: projectColor,
                         foregroundColor: Colors.white,
-                        padding: const EdgeInsets.symmetric(vertical: 16),
+                        padding: const EdgeInsets.symmetric(
+                            vertical: AppSpacing.lg),
                         shape: RoundedRectangleBorder(
-                          borderRadius: BorderRadius.circular(12),
+                          borderRadius:
+                              BorderRadius.circular(AppRadius.md),
                         ),
                         textStyle: const TextStyle(
                           fontSize: 16,
